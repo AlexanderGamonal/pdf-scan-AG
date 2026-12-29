@@ -394,35 +394,35 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pypdfium2"
-version = "5.14.0"
+version = "5.16.0"
 description = "Python bindings to PDFium"
 optional = false
 python-versions = ">=3.6"
 groups = ["main"]
 files = [
-    {file = "pypdfium2-5.14.0-py3-none-android_23_arm64_v8a.whl", hash = "sha256:bed597b2cea3990164e43f9003f71db18959d0abd5d73adc9c176e7be2d84b98"},
-    {file = "pypdfium2-5.14.0-py3-none-android_23_armeabi_v7a.whl", hash = "sha256:1951f0aed469150b13c62eabd501a9839e608ab9983ca8579be9eb73213b72b6"},
-    {file = "pypdfium2-5.14.0-py3-none-macosx_13_0_arm64.whl", hash = "sha256:2de384df66ba55fcaab0775f30f28ec1090af3dfa60276a07821efc96d993118"},
-    {file = "pypdfium2-5.14.0-py3-none-macosx_13_0_x86_64.whl", hash = "sha256:e4e203ea9710fd00e5448edb6f1615dc8587035357f75f40b432dde0c33e8da1"},
-    {file = "pypdfium2-5.14.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:f1b696e6901e16f114a2ec6332e5e3f8f5033a901614ead28499ab18ca6024f5"},
-    {file = "pypdfium2-5.14.0-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:593f2c952ae3ffdca0efcbb3d9464fbccb876254386114ff900cabef21157c3f"},
-    {file = "pypdfium2-5.14.0-py3-none-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:d436ee9e024f981e68f5775f5a9d115f93ea14ee6c2c6efd35dd17d83edf4942"},
-    {file = "pypdfium2-5.14.0-py3-none-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:f6f13bbcc5f4adabc2676e52f662c6cb375de86b314790b0ae08f3ab62eb116a"},
-    {file = "pypdfium2-5.14.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:11f281613fa22313d9c7ab89947665e84eccf8ebe40e1198a84a88352305648d"},
-    {file = "pypdfium2-5.14.0-py3-none-manylinux_2_27_s390x.manylinux_2_28_s390x.whl", hash = "sha256:51d9e9b64ebc34effaf57f9b6d4511b3f66ad3744bd1690d2cc6700853173dcf"},
-    {file = "pypdfium2-5.14.0-py3-none-manylinux_2_34_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:605ab9d0d4c5e223599c9065b88d16b2c1f131c807c80dea8adbb16f1433e95b"},
-    {file = "pypdfium2-5.14.0-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:382de7fe20d32c42993a274d7b6c555a5623a97570dfc1d2f5e0a16fe0d5d482"},
-    {file = "pypdfium2-5.14.0-py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:dbfd6deff68cc46b134acd6be380d98d694a9f018fbb622c07229225c85db389"},
-    {file = "pypdfium2-5.14.0-py3-none-musllinux_1_2_i686.whl", hash = "sha256:9f4d77db5232826dd03a63481f32164331b96c21fd68f0667b2e43dbae141a93"},
-    {file = "pypdfium2-5.14.0-py3-none-musllinux_1_2_ppc64le.whl", hash = "sha256:b40a0913196a1483f0fdc22a53f8719c3aef87f1c4d8d9c38d2ad4e207500fdf"},
-    {file = "pypdfium2-5.14.0-py3-none-musllinux_1_2_riscv64.whl", hash = "sha256:790e2cac1641a65912b73bd7243f45195d36f1663c85a3e1a126a8f5867c82a3"},
-    {file = "pypdfium2-5.14.0-py3-none-musllinux_1_2_s390x.whl", hash = "sha256:09b99c8f0cb427eb17fec13c0862ed598bba34b4843df153f70fff806a2820bc"},
-    {file = "pypdfium2-5.14.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:e70d87cb0577eab38f2106f9c9606b458930beef612a1b5f298772ed259f5ec0"},
-    {file = "pypdfium2-5.14.0-py3-none-pyemscripten_2026_0_wasm32.whl", hash = "sha256:c73be14076bedebd9bcaf9b062579c95c668580043bccd29eb0db502101d5716"},
-    {file = "pypdfium2-5.14.0-py3-none-win32.whl", hash = "sha256:9fd5cc94a389d50298e4d8cb79af6b9b8e0d785606e2a937725dc6e271c9c6e6"},
-    {file = "pypdfium2-5.14.0-py3-none-win_amd64.whl", hash = "sha256:149fd5c6397b8df8bf7911a93506eff0be874f877afe7ac936cf5d37d21a6a06"},
-    {file = "pypdfium2-5.14.0-py3-none-win_arm64.whl", hash = "sha256:eb8aeca157808f323e39ea298cc6d6c8e080c192ea2efb1ca81daa0f0ff4d095"},
-    {file = "pypdfium2-5.14.0.tar.gz", hash = "sha256:c5f009b3157f10e97dceb55963f5910eff92feb00587ba10a76f12b87ce1a4b6"},
+    {file = "pypdfium2-5.16.0-py3-none-android_23_arm64_v8a.whl", hash = "sha256:748d6fcfe242b4cd71c4997fc1daf6c5027eff87b04523b58cffef781f1edba6"},
+    {file = "pypdfium2-5.16.0-py3-none-android_23_armeabi_v7a.whl", hash = "sha256:9aad6b7a88d6ab2fc29aab5d077fa0be8a971d073b26353081cb8887d56a7b7c"},
+    {file = "pypdfium2-5.16.0-py3-none-macosx_13_0_arm64.whl", hash = "sha256:c5da8b7dda11331208dc5678f06184ed87444078dd3cdc9830aa56c4f9c427cc"},
+    {file = "pypdfium2-5.16.0-py3-none-macosx_13_0_x86_64.whl", hash = "sha256:65aeda7bb1baa9b445b4a5e0312ad2e753f0d0b54f3a44628f7fdbf7c2b1cdd1"},
+    {file = "pypdfium2-5.16.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:eed3dcd8ca89a4333ba55900ff3ffa69489a09baf36a508828754b1f913134a9"},
+    {file = "pypdfium2-5.16.0-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:ae325bc581396903aa081fd4e96a4564bd48bbf59b3927cd6827dc3762dc40b4"},
+    {file = "pypdfium2-5.16.0-py3-none-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:ac16aaea19c01a79da39dae2cab5445d6bdcb137ee394f9741d2acdfbd67690e"},
+    {file = "pypdfium2-5.16.0-py3-none-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:f5c352bde326663be6b7189b4b6dd29b78f33aa1ebba81e88c5e1c7b397d9377"},
+    {file = "pypdfium2-5.16.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:0e3db86fab2a61f32fee081bad893fd7935bf2ff48f1dadd4d38d53d27058e75"},
+    {file = "pypdfium2-5.16.0-py3-none-manylinux_2_27_s390x.manylinux_2_28_s390x.whl", hash = "sha256:12de4d79191b6757d6e5c67f0f7d7e757ae53c1c72b32baffaa62d294ea40a38"},
+    {file = "pypdfium2-5.16.0-py3-none-manylinux_2_34_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:7b19f4190677034d9fe1f52b8d33f23fef8f770a90a61da621ad2cd7853253e8"},
+    {file = "pypdfium2-5.16.0-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:8abf568084614a8607d5efd60d313a894a693ad2e7de53c9e09c30deb9e4d1e8"},
+    {file = "pypdfium2-5.16.0-py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:bb6336bf8d28dc1ab1e34af470256c3bc4e592bc78d00e8ca643b296410f7e68"},
+    {file = "pypdfium2-5.16.0-py3-none-musllinux_1_2_i686.whl", hash = "sha256:5a27a4cc9d8553d3da0da5cd6c786cba306adf2fa860df3136a33d13d445b7af"},
+    {file = "pypdfium2-5.16.0-py3-none-musllinux_1_2_ppc64le.whl", hash = "sha256:3650265a591f789e2ba80450f90f482db95bc9cf3aa8f1b77233f156e9276d75"},
+    {file = "pypdfium2-5.16.0-py3-none-musllinux_1_2_riscv64.whl", hash = "sha256:1f5924b841177275014fd0aa3f526a9cde049892fc0b85b332be0a83e0596edc"},
+    {file = "pypdfium2-5.16.0-py3-none-musllinux_1_2_s390x.whl", hash = "sha256:6a07acb108be09754c60dfb4738a0f9a94a171f3f0d71d440c016bc7cd003df9"},
+    {file = "pypdfium2-5.16.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:5a3d3dc7d80cec6fe947b6dbdb1f69c3fede10901b710f328d8049b3d3f8dc10"},
+    {file = "pypdfium2-5.16.0-py3-none-pyemscripten_2026_0_wasm32.whl", hash = "sha256:e330a6681cb0720e765df376dd734e5840e29d84af826cfae19384c089e68fa6"},
+    {file = "pypdfium2-5.16.0-py3-none-win32.whl", hash = "sha256:4e2467f514f3bf50273514f99430efcb743c2c6322c60aeb2e415f90782b7e28"},
+    {file = "pypdfium2-5.16.0-py3-none-win_amd64.whl", hash = "sha256:20b6c37a2e88c2f8a446f4c64fa782fb55851202026bff743583be7ea7be47dc"},
+    {file = "pypdfium2-5.16.0-py3-none-win_arm64.whl", hash = "sha256:b16e74ee74b5390c96d446d8cb56ebb4f7056c4755ec4ea6a16e637515a21e59"},
+    {file = "pypdfium2-5.16.0.tar.gz", hash = "sha256:01e75d8135831372b9dbce0ca35800d9782771a1197778f74ccbc72a9084c552"},
 ]
 
 [[package]]
